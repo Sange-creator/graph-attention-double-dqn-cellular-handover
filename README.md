@@ -1,8 +1,8 @@
-# Graph-Attention Double-DQN for Cellular Handover: A Paired Simulation Evaluation
+# Graph Attention and Double DQN for Vehicular Cellular Handover in a Matched Simulation Study
 
-Research code and manuscript by Saange Tamang and Sulav Kandel, Paschimanchal Campus, Institute of Engineering, Tribhuvan University, Pokhara, Nepal. The manuscript was prepared for the 19th IOE Graduate Conference, 2026.
+Research code and manuscript by Saange Tamang and Sulav Kandel, Paschimanchal Campus, Institute of Engineering, Tribhuvan University, Pokhara, Nepal. The paper was accepted and presented at the 19th IOE Graduate Conference in 2026. Proceedings citation pending.
 
-[Read the paper](paper/article.pdf) | [Paper source](paper/) | [Architecture](docs/ARCHITECTURE.md) | [Data and reproducibility](docs/DATA_AND_REPRODUCIBILITY.md)
+[Conference manuscript](https://sange-creator.github.io/assets/documents/handover-study.pdf) | [Earlier manuscript and source](paper/) | [Architecture](docs/ARCHITECTURE.md) | [Data and reproducibility](docs/DATA_AND_REPRODUCIBILITY.md)
 
 ## What this project does
 
@@ -88,6 +88,28 @@ python -m toponet --help
 
 On Windows, activate the environment with `.venv\Scripts\activate`.
 
+## Run the synthetic handover demo
+
+After [installing the package](#install), run this from the repository root:
+
+```bash
+python examples/synthetic_handover.py
+```
+
+The example replays the same generated 295 m route with three cells and fixed seeds. It compares
+the A3-style, immediate-signal, and load-aware rules and prints a CSV table to standard output.
+With the default settings, the output is approximately:
+
+```csv
+controller,duration_s,throughput_mbps,handovers,ping_pongs
+a3_style,29.5,18.439,2,0
+immediate_signal,29.5,19.569,2,0
+load_aware,29.5,19.569,2,0
+```
+
+The demo shows how to inspect simulator output from a matched run using public synthetic inputs.
+The conference results and learned-policy evaluation use the separately documented experiment assets.
+
 ## Run the code checks
 
 From the repository root, after installation:
@@ -118,7 +140,7 @@ The [paper folder](paper/README.md) explains how to build the manuscript PDF. Bu
 
 When referring to this work, use the manuscript title and authors:
 
-> Saange Tamang and Sulav Kandel. “Graph-Attention Double-DQN for Cellular Handover: A Paired Simulation Evaluation.” Manuscript prepared for the 19th IOE Graduate Conference, 2026.
+> Saange Tamang and Sulav Kandel. “Graph Attention and Double DQN for Vehicular Cellular Handover in a Matched Simulation Study.” Accepted and presented at the 19th IOE Graduate Conference, 2026. Proceedings citation pending.
 
 ## License
 
