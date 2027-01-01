@@ -2,7 +2,7 @@
 
 Research code and manuscript by Saange Tamang and Sulav Kandel, Paschimanchal Campus, Institute of Engineering, Tribhuvan University, Pokhara, Nepal. The paper was accepted and presented at the 19th IOE Graduate Conference in 2026. Proceedings citation pending.
 
-[Conference manuscript](https://sange-creator.github.io/assets/documents/handover-study.pdf) | [Earlier manuscript and source](paper/) | [Architecture](docs/ARCHITECTURE.md) | [Data and reproducibility](docs/DATA_AND_REPRODUCIBILITY.md)
+[Accepted paper (PDF)](paper/handover-study-accepted.pdf) | [Earlier manuscript and source](paper/) | [Architecture](docs/ARCHITECTURE.md) | [Data and reproducibility](docs/DATA_AND_REPRODUCIBILITY.md)
 
 ## What this project does
 

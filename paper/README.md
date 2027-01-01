@@ -1,6 +1,10 @@
 # Paper
 
-This folder contains the author-identified manuscript, “Graph-Attention Double-DQN for Cellular Handover: A Paired Simulation Evaluation,” by Saange Tamang and Sulav Kandel.
+**Current paper:** [`handover-study-accepted.pdf`](handover-study-accepted.pdf), “Graph Attention and Double DQN for Vehicular Cellular Handover in a Matched Simulation Study,” by Saange Tamang and Sulav Kandel. Accepted and presented at the 19th IOE Graduate Conference, 2026. Proceedings citation pending.
+
+## Earlier manuscript
+
+The other files are the earlier submitted manuscript, “Graph-Attention Double-DQN for Cellular Handover: A Paired Simulation Evaluation,” by Saange Tamang and Sulav Kandel.
 
 ## Files
 
